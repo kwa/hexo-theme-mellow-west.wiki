@@ -25,4 +25,4 @@ If you have not installed Hexo yet, please refer to [Hexo Documentation](https:/
 
 1. [Custom Markdown Syntax](https://github.com/kwa/hexo-theme-mellow-west/wiki/9.-Custom-markdown-syntax)
 
-1. [Theme Advanced Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/91.-Topic-advanced-configuration)
+1. [Topic Advanced Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/91.-Topic-advanced-configuration)
