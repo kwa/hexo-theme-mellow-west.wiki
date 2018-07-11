@@ -9,20 +9,20 @@ If you have not installed Hexo yet, please refer to [Hexo Documentation](https:/
 
 1. [Theme Installation](https://github.com/kwa/hexo-theme-mellow-west/wiki/1.-Theme-installation)
 
-2. [Theme General Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/2.-Theme-general-configuration)
+1. [Theme General Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/2.-Theme-general-configuration)
 
-3. [Leancloud-based Article Reading and Commenting System](https://github.com/kwa/hexo-theme-mellow-west/wiki/3.-Leancloud-based-article-reading-and-commenting-system-valine)
+1. [Leancloud-based Article Reading and Commenting System](https://github.com/kwa/hexo-theme-mellow-west/wiki/3.-Leancloud-based-article-reading-and-commenting-system-valine)
 
-4. [Github-based Commenting System - gitment](https://github.com/kwa/hexo-theme-mellow-west/wiki/4.-Github-based-commenting-gitment)
+1. [Github-based Commenting System - gitment](https://github.com/kwa/hexo-theme-mellow-west/wiki/4.-Github-based-commenting-gitment)
 
-5. [DaoVoice Chat Room](https://github.com/kwa/hexo-theme-mellow-west/wiki/5.-DaoVoice-chat-room)
+1. [DaoVoice Chat Room](https://github.com/kwa/hexo-theme-mellow-west/wiki/5.-DaoVoice-chat-room)
 
-6. [File Header Common Settings](https://github.com/kwa/hexo-theme-mellow-west/wiki/6.-File-header-common-settings)
+1. [File Header Common Settings](https://github.com/kwa/hexo-theme-mellow-west/wiki/6.-File-header-common-settings)
 
-7. [Image Citation](https://github.com/kwa/hexo-theme-mellow-west/wiki/7.-Image-citation)
+1. [Image Citation](https://github.com/kwa/hexo-theme-mellow-west/wiki/7.-Image-citation)
 
-8. [Music Citation](https://github.com/kwa/hexo-theme-mellow-west/wiki/8.-Music-reference)
+1. [Music Citation](https://github.com/kwa/hexo-theme-mellow-west/wiki/8.-Music-reference)
 
-9. [Custom Markdown Syntax](https://github.com/kwa/hexo-theme-mellow-west/wiki/9.-Custom-markdown-syntax)
+1. [Custom Markdown Syntax](https://github.com/kwa/hexo-theme-mellow-west/wiki/9.-Custom-markdown-syntax)
 
-91. [Theme Advanced Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/91.-Topic-advanced-configuration)
+1. [Theme Advanced Configuration](https://github.com/kwa/hexo-theme-mellow-west/wiki/91.-Topic-advanced-configuration)
